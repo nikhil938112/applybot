@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body {
+    background: #0A0C10;
+    color: #E8ECF8;
+    font-family: 'Syne', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #2A3050; border-radius: 2px; }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface border border-border rounded-2xl p-4 mb-3;
+  }
+  .card-title {
+    @apply text-xs font-mono text-txt3 uppercase tracking-widest mb-3;
+  }
+  .field label {
+    @apply text-xs font-mono text-txt3 uppercase tracking-wide mb-1 block;
+  }
+  .field input,
+  .field select,
+  .field textarea {
+    @apply w-full bg-bg3 border border-border rounded-lg px-3 py-2 text-txt text-sm
+           focus:outline-none focus:border-accent transition-colors;
+    font-family: 'Syne', sans-serif;
+  }
+  .field select option { background: #181C28; }
+  .btn {
+    @apply px-4 py-2 rounded-lg border border-border2 bg-surface text-txt2 text-sm font-medium
+           hover:bg-surface2 hover:text-txt transition-all cursor-pointer;
+    font-family: 'Syne', sans-serif;
+  }
+  .btn-primary {
+    @apply bg-accent border-accent text-white hover:bg-accent2 hover:border-accent2;
+  }
+  .btn-sm { @apply px-3 py-1.5 text-xs; }
+  .btn-danger { @apply border-danger/40 text-danger hover:bg-danger/10; }
+  .pill {
+    @apply text-xs px-2.5 py-0.5 rounded-full font-mono font-medium border;
+  }
+  .status-applied  { @apply bg-green/10 text-green border-green/30; }
+  .status-pending  { @apply bg-amber/10 text-amber border-amber/30; }
+  .status-skipped  { @apply bg-surface2 text-txt3 border-border; }
+  .status-failed   { @apply bg-danger/10 text-danger border-danger/30; }
+  .status-applying { @apply bg-accent/10 text-accent2 border-accent/30; }
+  .tag-skill {
+    @apply text-xs px-2.5 py-1 rounded-full bg-accent/10 text-accent2
+           border border-accent/25 font-mono font-medium cursor-pointer
+           hover:bg-danger/10 hover:text-danger hover:border-danger/30 transition-colors;
+  }
+  .toggle-track {
+    @apply relative w-9 h-5 rounded-full cursor-pointer transition-colors duration-200
+           bg-surface2 border border-border2;
+  }
+  .toggle-track.on { @apply bg-accent border-accent; }
+  .toggle-thumb {
+    @apply absolute top-0.5 left-0.5 w-4 h-4 rounded-full bg-txt3 transition-transform duration-200;
+  }
+  .toggle-track.on .toggle-thumb { @apply translate-x-4 bg-white; }
+  .nav-btn {
+    @apply flex items-center gap-2.5 w-full px-3 py-2.5 rounded-lg text-sm font-medium text-txt2
+           border border-transparent transition-all cursor-pointer text-left;
+    font-family: 'Syne', sans-serif;
+    background: none;
+  }
+  .nav-btn:hover { @apply bg-surface text-txt; }
+  .nav-btn.active { @apply bg-accent/10 text-accent2 border-accent/25; }
+  .ai-bar {
+    @apply bg-bg2 border border-border rounded-xl p-3 mb-3;
+  }
+  .progress { @apply h-0.5 bg-border rounded-full overflow-hidden mt-2; }
+  .progress-fill {
+    @apply h-full rounded-full transition-all duration-500 ease-out;
+    background: linear-gradient(90deg, #4F6EF7, #22D3A5);
+  }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(34,211,165,.4); }
+  50%       { opacity: .7; box-shadow: 0 0 0 5px transparent; }
+}
+.pulse-dot { animation: pulse-dot 1.5s ease-in-out infinite; }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.fade-in { animation: fadeIn .25s ease-out both; }

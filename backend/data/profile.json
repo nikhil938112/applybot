@@ -1,0 +1,72 @@
+{
+  "personal": {
+    "full_name": "Nikhil Kumar Palem",
+    "email": "palemnikhilkumar@gmail.com",
+    "phone": "+91 9381122342",
+    "location": "Hyderabad, Telangana",
+    "linkedin_url": "https://www.linkedin.com/in/nikhil-kumar-palem-27291822b/",
+    "github_url": "https://github.com/nikhil938112",
+    "portfolio_url": "https://palemnikhilkumars-portfolio.lovable.app/"
+  },
+  "experience": {
+    "current_title": "Software Engineer",
+    "years": 0,
+    "current_company": "",
+    "notice_period_days": 0,
+    "expected_ctc_lpa": "4-15",
+    "current_ctc_lpa": "0"
+  },
+  "education": {
+    "degree": "B.Tech Computer Science",
+    "institution": "ANURAG UNIVERSITY Hyderabad",
+    "year": 2025
+  },
+  "skills": [
+    "Python",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "MongoDB",
+    "Tableau",
+    "Git",
+    "REST API",
+    "vercel",
+    "Render"
+  ],
+  "resume_path": "C:\\Users\\NIKHIL GOUD\\Desktop\\PROJECTS\\applybot\\backend\\data\\resumes\\Nikhil kumar's Resume.pdf",
+  "cover_letter_template": "I'm excited to apply for the {role} position at {company}.  I've built scalable systems that serve millions of users. I thrive in {mode} environments. I'd love to bring this expertise to your team.",
+  "filters": {
+    "job_titles": [
+      "Software Engineer",
+      "SDE",
+      "SDE-2",
+      "Backend Engineer",
+      "Full Stack Developer",
+      "Python Developer",
+      "Node.js Developer"
+    ],
+    "locations": [
+      "Hyderabad",
+      "Bangalore",
+      "Remote",
+      "Mumbai"
+    ],
+    "work_modes": [
+      "Remote",
+      "Hybrid",
+      "On-site"
+    ],
+    "min_match_score": 78,
+    "max_applications_per_day": 25,
+    "skip_if_no_salary": false,
+    "skip_reapply_days": 90,
+    "prefer_easy_apply": true,
+    "pause_on_weekends": false,
+    "experience_range": "2-5"
+  },
+  "platforms": {
+    "linkedin": true,
+    "naukri": true,
+    "indeed": true
+  }
+}

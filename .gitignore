@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+logs/
+
+# Environment (NEVER commit this)
+.env
+backend/.env
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Resume files (private)
+backend/data/resumes/
+
+# Application data (optional - commit if you want to track history)
+# backend/data/applications.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/settings.json
+.vscode/*.code-workspace
+
+# Playwright
+playwright-report/
+test-results/

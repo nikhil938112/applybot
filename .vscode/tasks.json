@@ -1,0 +1,61 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "🚀 Start Backend API",
+      "type": "shell",
+      "command": "cd backend && python main.py --api",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "name": "ApplyBot API"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "🎨 Start Frontend",
+      "type": "shell",
+      "command": "cd frontend && npm run dev",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "name": "ApplyBot UI"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "🤖 Run Bot (All Platforms)",
+      "type": "shell",
+      "command": "cd backend && python main.py",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "name": "ApplyBot Run"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "🧪 Dry Run (No Applications)",
+      "type": "shell",
+      "command": "cd backend && python main.py --dry-run",
+      "group": "build",
+      "presentation": {
+        "reveal": "always",
+        "panel": "new",
+        "name": "ApplyBot Dry Run"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "📊 Show Stats",
+      "type": "shell",
+      "command": "cd backend && python main.py --stats",
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": []
+    }
+  ]
+}
